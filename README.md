@@ -20,7 +20,7 @@ extension — no composer packages.
 ```php
 require 'norfix.php';
 
-$client = new NorfixClient('https://your-domain', 'MyApp', 'OWNER_ID', 'SECRET', '1.0');
+$client = new NorfixClient('https://ahanov.net', 'MyApp', 'OWNER_ID', 'SECRET', '1.0');
 $client->handshake();
 $client->licenseLogin('NRFX-XXXX-XXXX-XXXX');
 $client->sessionCheck();   // renew every heartbeat_seconds

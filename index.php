@@ -6,7 +6,7 @@ session_start();
 require __DIR__ . '/norfix.php';
 
 // --- fill these in from your NORFIX dashboard (Apps -> your app) -------------
-const BASE_URL = 'http://127.0.0.1:8090';
+const BASE_URL = 'https://ahanov.net';
 const APP_NAME = 'DemoApp';
 const OWNER_ID = 'YOUR_OWNER_ID';
 const SECRET   = 'YOUR_APP_SECRET';
